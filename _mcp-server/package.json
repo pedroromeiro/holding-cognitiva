@@ -1,0 +1,14 @@
+{
+  "name": "holding-cognitiva-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server para a Holding Cognitiva no Obsidian",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.js --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  }
+}

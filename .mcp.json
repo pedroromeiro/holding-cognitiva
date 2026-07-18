@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "obsidian-holding": {
+      "command": "node",
+      "args": ["C:\\Users\\SHARK\\Documents\\Obsidian Vault\\_mcp-server\\server.js"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": [
+        "read_note",
+        "write_note",
+        "search_notes",
+        "list_folder",
+        "update_note_metadata",
+        "get_agent_context",
+        "list_pending_tickets",
+        "create_ticket",
+        "create_report",
+        "agente_sdr_executar",
+        "agente_closer_executar",
+        "agente_orquestrador_executar",
+        "agente_analista_executar",
+        "agente_coletor_executar",
+        "agente_roteirista_executar",
+        "agente_ceo_executar",
+        "agente_monitor_executar",
+        "agente_cfo_executar",
+        "agente_nutricao_executar",
+        "agente_jarvis_executar",
+        "agente_estrategista_executar",
+        "agente_copywriter_executar",
+        "agente_criativo_executar",
+        "agente_gestor_trafego_executar",
+        "agente_social_media_executar",
+        "agente_video_editor_executar",
+        "agente_analista_metricas_executar",
+        "agente_arquiteto_funis_executar",
+        "agente_crm_marketing_executar",
+        "agente_automacao_campanhas_executar",
+        "orquestrar_tarefa",
+        "criar_agente_rapido",
+        "diagnostico_completo"
+      ]
+    }
+  }
+}

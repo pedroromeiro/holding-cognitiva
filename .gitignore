@@ -1,0 +1,39 @@
+# === SEGREDOS — NUNCA COMMITAR ===
+_mcp-server/secrets.json
+_mcp-server/crew_agents/api_keys.json
+_mcp-server/sowork-config.json
+# Dump de conversa contendo chaves em texto plano
+2026-06-14-215631-eleve-seu-qi-180-e-elabore-henriquecimento-intel.txt
+**/api_keys.json
+**/secrets.json
+*.env
+.env*
+*.key
+*.pem
+cloudflared-config.yml
+
+# === Arquivos temporários ===
+*.tmp
+*.tmp.*
+*.log
+_Logs/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+
+# === Node ===
+node_modules/
+npm-debug.log*
+
+# === Obsidian (estado local / plugins de terceiros) ===
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/cache
+.trash/
+
+# === Sistema ===
+.DS_Store
+Thumbs.db

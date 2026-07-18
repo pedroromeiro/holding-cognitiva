@@ -1,0 +1,16 @@
+{
+  "sessoes": 7,
+  "total_interacoes": 191,
+  "perguntas_feitas": [
+    "Qual a diferenca entre sua memoria e sua imaginacao?",
+    "O que o mercado esta valorizando que voce esta ignorando?",
+    "Se sua holding fosse um organismo vivo, qual orgao estaria doente?",
+    "Como voce distinguiria uma intuicao genuina de um vies disfarcado?"
+  ],
+  "topicos_explorados": [],
+  "insights_gerados": [],
+  "nivel_expansao": 1,
+  "ultima_interacao": "2026-06-14T03:59:33.800Z",
+  "dominios_conhecimento": [],
+  "ciclos_socraticos": 4
+}

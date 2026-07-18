@@ -1,0 +1,194 @@
+{
+  "agentes": [
+    {
+      "arquivo": "Funcionario_Estrategista_Midia.md",
+      "completude": 92,
+      "problemas": [
+        "Falta campo modelo_operacional no YAML",
+        "Nao define caminho de comunicacao com CEO",
+        "Faltam criterios de sucesso para revisao estrategica trimestral"
+      ],
+      "melhorias": [
+        "Adicionar secao de Canais de Comunicacao com CEO",
+        "Incluir template de Briefing Criativo",
+        "Definir Share of Voice como KPI secundario",
+        "Adicionar gatilho de escalacao para falha de budget allocation"
+      ],
+      "nota_geral": 8
+    },
+    {
+      "arquivo": "Funcionario_Copywriter_Senior.md",
+      "completude": 90,
+      "problemas": [
+        "Nao especifica formato do briefing recebido do Estrategista",
+        "Falta integracao explicita com Video Editor IA",
+        "Nao define fallback se 3 variacoes falharem no teste A/B"
+      ],
+      "melhorias": [
+        "Adicionar secao de Integracao com Video Editor IA para scripts",
+        "Incluir fallback: se 3 variacoes falharem gerar 5 com gatilho diferente",
+        "Adicionar campo limite_revisoes no YAML",
+        "Especificar formato do ticket no _Tickets_Midia/"
+      ],
+      "nota_geral": 8
+    },
+    {
+      "arquivo": "Funcionario_Criativo_Visual.md",
+      "completude": 85,
+      "problemas": [
+        "Falta integracao com Video Editor IA",
+        "Nao menciona formatos de video como thumbnails",
+        "Faltam metricas de qualidade visual alem de CTR",
+        "Nao especifica como recebe metadados do Copywriter"
+      ],
+      "melhorias": [
+        "Adicionar integracao com Video Editor IA para thumbnails",
+        "Incluir Criterios de Qualidade Visual (resolucao, contraste)",
+        "Adicionar KPI de consistencia visual da marca",
+        "Especificar SLA de entrega apos receber copy"
+      ],
+      "nota_geral": 7
+    },
+    {
+      "arquivo": "Funcionario_Gestor_Trafego.md",
+      "completude": 93,
+      "problemas": [
+        "Nao menciona integracao com CRM Marketing para remarketing",
+        "Falta tratamento de erro para API fora do ar",
+        "Nao especifica limite de escalonamento diario"
+      ],
+      "melhorias": [
+        "Adicionar integracao com CRM Marketing para audiencias",
+        "Incluir secao de Tratamento de Falhas de API",
+        "Definir limite maximo de escalonamento (ex: 100% em 7 dias)",
+        "Adicionar KPI de velocidade de otimizacao"
+      ],
+      "nota_geral": 8
+    },
+    {
+      "arquivo": "Funcionario_Analista_Metricas.md",
+      "completude": 95,
+      "problemas": [
+        "Nao especifica formato de entrega dos relatorios",
+        "Falta integracao com CRM Marketing para metricas de CRM",
+        "Nao define acao para dados inconsistentes de plataforma"
+      ],
+      "melhorias": [
+        "Adicionar secao de Formato de Entrega (PDF, dashboard, webhook)",
+        "Incluir integracao com CRM Marketing",
+        "Adicionar protocolo de Tratamento de Dados Inconsistentes",
+        "Incluir KPI de tempo de deteccao de anomalia"
+      ],
+      "nota_geral": 8
+    },
+    {
+      "arquivo": "Funcionario_Funis_Conversao.md",
+      "completude": 88,
+      "problemas": [
+        "Nao especifica integracao com CRM Marketing",
+        "Falta integracao com Gestor de Trafego para remarketing",
+        "Frequencia de revisao vaga (a cada 30 dias)",
+        "Faltam metricas de saude do funil por etapa"
+      ],
+      "melhorias": [
+        "Adicionar integracao com CRM Marketing para disparos",
+        "Incluir integracao com Gestor de Trafego para audiencias",
+        "Definir revisoes semanais com gatilhos objetivos",
+        "Adicionar KPI de velocidade do funil (tempo TOF ate BOF)"
+      ],
+      "nota_geral": 7
+    },
+    {
+      "arquivo": "Funcionario_Automacao_Campanhas.md",
+      "completude": 90,
+      "problemas": [
+        "Nao especifica comunicacao com Orquestrador central",
+        "Falta definicao detalhada de auto-recuperacao",
+        "Nao menciona backup de dados ou disaster recovery",
+        "Faltam metricas de performance do pipeline"
+      ],
+      "melhorias": [
+        "Adicionar secao de Diferenca do Orquestrador Central",
+        "Detalhar auto-recuperacao (rollback, failover, retry)",
+        "Incluir plano de disaster recovery",
+        "Adicionar KPI de throughput do pipeline"
+      ],
+      "nota_geral": 7
+    },
+    {
+      "arquivo": "Funcionario_CRM_Marketing.md",
+      "completude": 87,
+      "problemas": [
+        "Falta integracao com Analista de Metricas",
+        "Nao especifica como recebe leads do _Tickets/",
+        "Faltam regras detalhadas de LGPD",
+        "Nao menciona integracao com Arquiteto de Funis"
+      ],
+      "melhorias": [
+        "Adicionar integracao com Analista de Metricas",
+        "Incluir fluxo de ingestao de leads do _Tickets/",
+        "Detalhar conformidade LGPD (prazos, exclusao, opt-out)",
+        "Adicionar integracao com Arquiteto de Funis"
+      ],
+      "nota_geral": 7
+    },
+    {
+      "arquivo": "Funcionario_Social_Media.md",
+      "completude": 85,
+      "problemas": [
+        "Nao menciona integracao com Video Editor IA",
+        "Falta integracao com Analista de Metricas",
+        "Nao especifica como identifica tendencias",
+        "Faltam metricas de qualidade de resposta"
+      ],
+      "melhorias": [
+        "Adicionar integracao com Video Editor IA para reels",
+        "Incluir report de metricas organicas para Analista",
+        "Detalhar processo de identificacao de tendencias",
+        "Adicionar KPI de qualidade de atendimento"
+      ],
+      "nota_geral": 7
+    },
+    {
+      "arquivo": "Funcionario_Video_Editor_IA.md",
+      "completude": 82,
+      "problemas": [
+        "Nao especifica como recebe scripts do Copywriter",
+        "Falta integracao com Criativo Visual para thumbnails",
+        "Nao menciona integracao com Social Media",
+        "Faltam metricas de qualidade de video",
+        "Nao define fallback se API de geracao falhar"
+      ],
+      "melhorias": [
+        "Adicionar fluxo de recebimento de scripts do Copywriter",
+        "Incluir integracao com Criativo Visual",
+        "Adicionar integracao com Social Media para publicacao",
+        "Incluir metricas de qualidade (resolucao, audio, legendas)",
+        "Adicionar tratamento de falhas de API com fallback"
+      ],
+      "nota_geral": 7
+    }
+  ],
+  "padroes_observados": [
+    "Todos os 10 agentes possuem YAML frontmatter completo com tipo cargo nivel departamento reporta_para status escala modelo_ia ferramentas output_esperado kpi_principal e ultima_atuacao",
+    "Todos reportam direta ou indiretamente ao Estrategista de Midia centralizando a hierarquia",
+    "Todos usam escala 24h7d indicando operacao continua e autonoma",
+    "Todos possuem KPIs numericos e mensuraveis facilitando avaliacao objetiva",
+    "Todos tem Regras de Autonomia claras com limites definidos",
+    "Todos tem Processo Diario com horarios definidos criando previsibilidade",
+    "Maioria usa _Tickets_Midia como barramento de comunicacao entre agentes",
+    "Modelos de IA sao consistentes: senior usa claude-opus pleno usa claude-sonnet"
+  ],
+  "lacunas_gerais": [
+    "Nenhum agente especifica como lidar com falhas de comunicacao entre agentes",
+    "Falta um Plano de Continuidade para quando um agente falha (quem cobre)",
+    "Integracoes entre agentes sao mencionadas mas raramente detalhadas (formato SLA fallback)",
+    "Nenhum agente tem secao de Tratamento de Erros ou Excecoes",
+    "Faltam definicoes de limite de recursos (copias por dia criativos por dia budget maximo)",
+    "Nao ha padronizacao do formato dos tickets no _Tickets_Midia",
+    "Ausencia de metricas de qualidade para entregaveis criativos alem de CTR",
+    "Nenhum agente menciona versionamento ou historico de alteracoes",
+    "Falta integracao explicita com o Treasury para registro de aprendizados",
+    "Nao ha definicao de limite de autonomia temporal (se nao receber resposta em X horas o que fazer)"
+  ]
+}
